@@ -1,0 +1,28 @@
+server:
+  port: 8090
+
+spring:
+  application:
+    name: ai-service
+
+eureka:
+  client:
+    service-url:
+      defaultZone: http://discovery-server:8761/eureka
+
+jwt:
+  secret: this-is-my-ultra-long-jwt-secret-key-12347890
+  expiration-ms: 86400000
+
+gemini:
+  api-key: ${GEMINI_API_KEY:}
+
+groq:
+  api-key: ${GROQ_API_KEY:}
+  model: llama-3.3-70b-versatile
+
+api:
+  gateway:
+    url: http://api-gateway:8080
+
+
